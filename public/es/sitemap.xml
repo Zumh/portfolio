@@ -2,1255 +2,1255 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/es/engineering/</loc>
+    <loc>http://localhost:1313/portfolio/es/engineering/</loc>
     <lastmod>2025-05-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/engineering/"
+                href="http://localhost:1313/portfolio/engineering/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/engineering/"
+                href="http://localhost:1313/portfolio/es/engineering/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/engineering/"
+                href="http://localhost:1313/portfolio/fr/engineering/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/contributions/</loc>
+    <loc>http://localhost:1313/portfolio/es/contributions/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/contributions/"
+                href="http://localhost:1313/portfolio/contributions/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/contributions/"
+                href="http://localhost:1313/portfolio/es/contributions/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/contributions/"
+                href="http://localhost:1313/portfolio/fr/contributions/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/blog/</loc>
+    <loc>http://localhost:1313/portfolio/es/blog/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/blog/"
+                href="http://localhost:1313/portfolio/blog/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/blog/"
+                href="http://localhost:1313/portfolio/es/blog/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/blog/"
+                href="http://localhost:1313/portfolio/fr/blog/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/chile/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/chile/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/chile/"
+                href="http://localhost:1313/portfolio/tags/chile/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/chile/"
+                href="http://localhost:1313/portfolio/es/tags/chile/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/chile/"
+                href="http://localhost:1313/portfolio/fr/tags/chile/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/earthquake-engineering/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/earthquake-engineering/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/earthquake-engineering/"
+                href="http://localhost:1313/portfolio/tags/earthquake-engineering/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/earthquake-engineering/"
+                href="http://localhost:1313/portfolio/es/tags/earthquake-engineering/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/earthquake-engineering/"
+                href="http://localhost:1313/portfolio/fr/tags/earthquake-engineering/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/</loc>
+    <loc>http://localhost:1313/portfolio/es/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/"
+                href="http://localhost:1313/portfolio/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/"
+                href="http://localhost:1313/portfolio/es/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/"
+                href="http://localhost:1313/portfolio/fr/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/fiber-models/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/fiber-models/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/fiber-models/"
+                href="http://localhost:1313/portfolio/tags/fiber-models/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/fiber-models/"
+                href="http://localhost:1313/portfolio/es/tags/fiber-models/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/fiber-models/"
+                href="http://localhost:1313/portfolio/fr/tags/fiber-models/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/reinforced-concrete/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/reinforced-concrete/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/reinforced-concrete/"
+                href="http://localhost:1313/portfolio/tags/reinforced-concrete/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/reinforced-concrete/"
+                href="http://localhost:1313/portfolio/es/tags/reinforced-concrete/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/reinforced-concrete/"
+                href="http://localhost:1313/portfolio/fr/tags/reinforced-concrete/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/research/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/research/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/research/"
+                href="http://localhost:1313/portfolio/tags/research/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/research/"
+                href="http://localhost:1313/portfolio/es/tags/research/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/research/"
+                href="http://localhost:1313/portfolio/fr/tags/research/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/blog/thesis-structural-engineering-innovation/</loc>
+    <loc>http://localhost:1313/portfolio/es/blog/thesis-structural-engineering-innovation/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/blog/thesis-structural-engineering-innovation/"
+                href="http://localhost:1313/portfolio/blog/thesis-structural-engineering-innovation/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/blog/thesis-structural-engineering-innovation/"
+                href="http://localhost:1313/portfolio/es/blog/thesis-structural-engineering-innovation/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/blog/thesis-structural-engineering-innovation/"
+                href="http://localhost:1313/portfolio/fr/blog/thesis-structural-engineering-innovation/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/seismic-analysis/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/seismic-analysis/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/seismic-analysis/"
+                href="http://localhost:1313/portfolio/tags/seismic-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/seismic-analysis/"
+                href="http://localhost:1313/portfolio/es/tags/seismic-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/seismic-analysis/"
+                href="http://localhost:1313/portfolio/fr/tags/seismic-analysis/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/structural-engineering/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/structural-engineering/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/structural-engineering/"
+                href="http://localhost:1313/portfolio/tags/structural-engineering/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/structural-engineering/"
+                href="http://localhost:1313/portfolio/es/tags/structural-engineering/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/structural-engineering/"
+                href="http://localhost:1313/portfolio/fr/tags/structural-engineering/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/"
+                href="http://localhost:1313/portfolio/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/"
+                href="http://localhost:1313/portfolio/es/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/"
+                href="http://localhost:1313/portfolio/fr/tags/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/thesis/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/thesis/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/thesis/"
+                href="http://localhost:1313/portfolio/tags/thesis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/thesis/"
+                href="http://localhost:1313/portfolio/es/tags/thesis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/thesis/"
+                href="http://localhost:1313/portfolio/fr/tags/thesis/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/coding/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/coding/</loc>
     <lastmod>2025-06-27T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/coding/"
+                href="http://localhost:1313/portfolio/tags/coding/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/coding/"
+                href="http://localhost:1313/portfolio/es/tags/coding/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/coding/"
+                href="http://localhost:1313/portfolio/fr/tags/coding/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/education/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/education/</loc>
     <lastmod>2025-06-27T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/education/"
+                href="http://localhost:1313/portfolio/tags/education/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/education/"
+                href="http://localhost:1313/portfolio/es/tags/education/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/education/"
+                href="http://localhost:1313/portfolio/fr/tags/education/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/blog/frommathbooktoappafather-soncodingadventure/</loc>
+    <loc>http://localhost:1313/portfolio/es/blog/frommathbooktoappafather-soncodingadventure/</loc>
     <lastmod>2025-06-27T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/blog/frommathbooktoappafather-soncodingadventure/"
+                href="http://localhost:1313/portfolio/blog/frommathbooktoappafather-soncodingadventure/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/blog/frommathbooktoappafather-soncodingadventure/"
+                href="http://localhost:1313/portfolio/es/blog/frommathbooktoappafather-soncodingadventure/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/blog/frommathbooktoappafather-soncodingadventure/"
+                href="http://localhost:1313/portfolio/fr/blog/frommathbooktoappafather-soncodingadventure/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/interactive-learning/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/interactive-learning/</loc>
     <lastmod>2025-06-27T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/interactive-learning/"
+                href="http://localhost:1313/portfolio/tags/interactive-learning/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/interactive-learning/"
+                href="http://localhost:1313/portfolio/es/tags/interactive-learning/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/interactive-learning/"
+                href="http://localhost:1313/portfolio/fr/tags/interactive-learning/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/mathematics/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/mathematics/</loc>
     <lastmod>2025-06-27T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/mathematics/"
+                href="http://localhost:1313/portfolio/tags/mathematics/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/mathematics/"
+                href="http://localhost:1313/portfolio/es/tags/mathematics/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/mathematics/"
+                href="http://localhost:1313/portfolio/fr/tags/mathematics/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/parenting/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/parenting/</loc>
     <lastmod>2025-06-27T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/parenting/"
+                href="http://localhost:1313/portfolio/tags/parenting/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/parenting/"
+                href="http://localhost:1313/portfolio/es/tags/parenting/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/parenting/"
+                href="http://localhost:1313/portfolio/fr/tags/parenting/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/stem/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/stem/</loc>
     <lastmod>2025-06-27T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/stem/"
+                href="http://localhost:1313/portfolio/tags/stem/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/stem/"
+                href="http://localhost:1313/portfolio/es/tags/stem/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/stem/"
+                href="http://localhost:1313/portfolio/fr/tags/stem/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/visual-learning/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/visual-learning/</loc>
     <lastmod>2025-06-27T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/visual-learning/"
+                href="http://localhost:1313/portfolio/tags/visual-learning/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/visual-learning/"
+                href="http://localhost:1313/portfolio/es/tags/visual-learning/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/visual-learning/"
+                href="http://localhost:1313/portfolio/fr/tags/visual-learning/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/academic/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/academic/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/academic/"
+                href="http://localhost:1313/portfolio/tags/academic/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/academic/"
+                href="http://localhost:1313/portfolio/es/tags/academic/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/academic/"
+                href="http://localhost:1313/portfolio/fr/tags/academic/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/blog/academic-excellence-recognition/</loc>
+    <loc>http://localhost:1313/portfolio/es/blog/academic-excellence-recognition/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/blog/academic-excellence-recognition/"
+                href="http://localhost:1313/portfolio/blog/academic-excellence-recognition/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/blog/academic-excellence-recognition/"
+                href="http://localhost:1313/portfolio/es/blog/academic-excellence-recognition/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/blog/academic-excellence-recognition/"
+                href="http://localhost:1313/portfolio/fr/blog/academic-excellence-recognition/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/ai/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/ai/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/ai/"
+                href="http://localhost:1313/portfolio/tags/ai/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/ai/"
+                href="http://localhost:1313/portfolio/es/tags/ai/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/ai/"
+                href="http://localhost:1313/portfolio/fr/tags/ai/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/hugo/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/hugo/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/hugo/"
+                href="http://localhost:1313/portfolio/tags/hugo/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/hugo/"
+                href="http://localhost:1313/portfolio/es/tags/hugo/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/hugo/"
+                href="http://localhost:1313/portfolio/fr/tags/hugo/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/blog/careercanvas-hugo-theme/</loc>
+    <loc>http://localhost:1313/portfolio/es/blog/careercanvas-hugo-theme/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/blog/careercanvas-hugo-theme/"
+                href="http://localhost:1313/portfolio/blog/careercanvas-hugo-theme/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/blog/careercanvas-hugo-theme/"
+                href="http://localhost:1313/portfolio/es/blog/careercanvas-hugo-theme/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/blog/careercanvas-hugo-theme/"
+                href="http://localhost:1313/portfolio/fr/blog/careercanvas-hugo-theme/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/contributions/careercanvas-hugo-theme/</loc>
+    <loc>http://localhost:1313/portfolio/es/contributions/careercanvas-hugo-theme/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/contributions/careercanvas-hugo-theme/"
+                href="http://localhost:1313/portfolio/contributions/careercanvas-hugo-theme/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/contributions/careercanvas-hugo-theme/"
+                href="http://localhost:1313/portfolio/es/contributions/careercanvas-hugo-theme/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/contributions/careercanvas-hugo-theme/"
+                href="http://localhost:1313/portfolio/fr/contributions/careercanvas-hugo-theme/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/machine-learning/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/machine-learning/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/machine-learning/"
+                href="http://localhost:1313/portfolio/tags/machine-learning/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/machine-learning/"
+                href="http://localhost:1313/portfolio/es/tags/machine-learning/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/machine-learning/"
+                href="http://localhost:1313/portfolio/fr/tags/machine-learning/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/personal-journey/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/personal-journey/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/personal-journey/"
+                href="http://localhost:1313/portfolio/tags/personal-journey/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/personal-journey/"
+                href="http://localhost:1313/portfolio/es/tags/personal-journey/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/personal-journey/"
+                href="http://localhost:1313/portfolio/fr/tags/personal-journey/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/portfolio/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/portfolio/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/portfolio/"
+                href="http://localhost:1313/portfolio/tags/portfolio/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/portfolio/"
+                href="http://localhost:1313/portfolio/es/tags/portfolio/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/portfolio/"
+                href="http://localhost:1313/portfolio/fr/tags/portfolio/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/theme/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/theme/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/theme/"
+                href="http://localhost:1313/portfolio/tags/theme/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/theme/"
+                href="http://localhost:1313/portfolio/es/tags/theme/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/theme/"
+                href="http://localhost:1313/portfolio/fr/tags/theme/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/web-development/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/web-development/</loc>
     <lastmod>2025-05-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/web-development/"
+                href="http://localhost:1313/portfolio/tags/web-development/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/web-development/"
+                href="http://localhost:1313/portfolio/es/tags/web-development/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/web-development/"
+                href="http://localhost:1313/portfolio/fr/tags/web-development/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/automation/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/automation/</loc>
     <lastmod>2025-05-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/automation/"
+                href="http://localhost:1313/portfolio/tags/automation/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/automation/"
+                href="http://localhost:1313/portfolio/es/tags/automation/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/automation/"
+                href="http://localhost:1313/portfolio/fr/tags/automation/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/bim/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/bim/</loc>
     <lastmod>2025-05-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/bim/"
+                href="http://localhost:1313/portfolio/tags/bim/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/bim/"
+                href="http://localhost:1313/portfolio/es/tags/bim/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/bim/"
+                href="http://localhost:1313/portfolio/fr/tags/bim/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/construction-technology/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/construction-technology/</loc>
     <lastmod>2025-05-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/construction-technology/"
+                href="http://localhost:1313/portfolio/tags/construction-technology/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/construction-technology/"
+                href="http://localhost:1313/portfolio/es/tags/construction-technology/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/construction-technology/"
+                href="http://localhost:1313/portfolio/fr/tags/construction-technology/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/python/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/python/</loc>
     <lastmod>2025-05-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/python/"
+                href="http://localhost:1313/portfolio/tags/python/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/python/"
+                href="http://localhost:1313/portfolio/es/tags/python/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/python/"
+                href="http://localhost:1313/portfolio/fr/tags/python/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/blog/real-time-slab-deflection-analysis/</loc>
+    <loc>http://localhost:1313/portfolio/es/blog/real-time-slab-deflection-analysis/</loc>
     <lastmod>2025-05-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/blog/real-time-slab-deflection-analysis/"
+                href="http://localhost:1313/portfolio/blog/real-time-slab-deflection-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/blog/real-time-slab-deflection-analysis/"
+                href="http://localhost:1313/portfolio/es/blog/real-time-slab-deflection-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/blog/real-time-slab-deflection-analysis/"
+                href="http://localhost:1313/portfolio/fr/blog/real-time-slab-deflection-analysis/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/engineering/real-time-slab-deflection-analysis/</loc>
+    <loc>http://localhost:1313/portfolio/es/engineering/real-time-slab-deflection-analysis/</loc>
     <lastmod>2025-05-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/engineering/real-time-slab-deflection-analysis/"
+                href="http://localhost:1313/portfolio/engineering/real-time-slab-deflection-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/engineering/real-time-slab-deflection-analysis/"
+                href="http://localhost:1313/portfolio/es/engineering/real-time-slab-deflection-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/engineering/real-time-slab-deflection-analysis/"
+                href="http://localhost:1313/portfolio/fr/engineering/real-time-slab-deflection-analysis/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/real-time-analysis/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/real-time-analysis/</loc>
     <lastmod>2025-05-11T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/real-time-analysis/"
+                href="http://localhost:1313/portfolio/tags/real-time-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/real-time-analysis/"
+                href="http://localhost:1313/portfolio/es/tags/real-time-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/real-time-analysis/"
+                href="http://localhost:1313/portfolio/fr/tags/real-time-analysis/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/blog/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/blog/</loc>
     <lastmod>2025-05-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/blog/"
+                href="http://localhost:1313/portfolio/tags/blog/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/blog/"
+                href="http://localhost:1313/portfolio/es/tags/blog/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/blog/"
+                href="http://localhost:1313/portfolio/fr/tags/blog/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/careercanvas/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/careercanvas/</loc>
     <lastmod>2025-05-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/careercanvas/"
+                href="http://localhost:1313/portfolio/tags/careercanvas/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/careercanvas/"
+                href="http://localhost:1313/portfolio/es/tags/careercanvas/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/careercanvas/"
+                href="http://localhost:1313/portfolio/fr/tags/careercanvas/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/welcome/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/welcome/</loc>
     <lastmod>2025-05-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/welcome/"
+                href="http://localhost:1313/portfolio/tags/welcome/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/welcome/"
+                href="http://localhost:1313/portfolio/es/tags/welcome/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/welcome/"
+                href="http://localhost:1313/portfolio/fr/tags/welcome/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/blog/welcome-to-my-blog/</loc>
+    <loc>http://localhost:1313/portfolio/es/blog/welcome-to-my-blog/</loc>
     <lastmod>2025-05-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/blog/welcome-to-my-blog/"
+                href="http://localhost:1313/portfolio/blog/welcome-to-my-blog/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/blog/welcome-to-my-blog/"
+                href="http://localhost:1313/portfolio/es/blog/welcome-to-my-blog/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/blog/welcome-to-my-blog/"
+                href="http://localhost:1313/portfolio/fr/blog/welcome-to-my-blog/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/beam-analysis/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/beam-analysis/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/beam-analysis/"
+                href="http://localhost:1313/portfolio/tags/beam-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/beam-analysis/"
+                href="http://localhost:1313/portfolio/es/tags/beam-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/beam-analysis/"
+                href="http://localhost:1313/portfolio/fr/tags/beam-analysis/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/community/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/community/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/community/"
+                href="http://localhost:1313/portfolio/tags/community/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/community/"
+                href="http://localhost:1313/portfolio/es/tags/community/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/community/"
+                href="http://localhost:1313/portfolio/fr/tags/community/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/engineering/concrete_beam_designer/</loc>
+    <loc>http://localhost:1313/portfolio/es/engineering/concrete_beam_designer/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/engineering/concrete_beam_designer/"
+                href="http://localhost:1313/portfolio/engineering/concrete_beam_designer/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/engineering/concrete_beam_designer/"
+                href="http://localhost:1313/portfolio/es/engineering/concrete_beam_designer/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/engineering/concrete_beam_designer/"
+                href="http://localhost:1313/portfolio/fr/engineering/concrete_beam_designer/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/concrete-design/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/concrete-design/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/concrete-design/"
+                href="http://localhost:1313/portfolio/tags/concrete-design/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/concrete-design/"
+                href="http://localhost:1313/portfolio/es/tags/concrete-design/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/concrete-design/"
+                href="http://localhost:1313/portfolio/fr/tags/concrete-design/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/contact/</loc>
+    <loc>http://localhost:1313/portfolio/es/contact/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/contact/"
+                href="http://localhost:1313/portfolio/contact/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/contact/"
+                href="http://localhost:1313/portfolio/es/contact/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/contact/"
+                href="http://localhost:1313/portfolio/fr/contact/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/design-tools/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/design-tools/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/design-tools/"
+                href="http://localhost:1313/portfolio/tags/design-tools/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/design-tools/"
+                href="http://localhost:1313/portfolio/es/tags/design-tools/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/design-tools/"
+                href="http://localhost:1313/portfolio/fr/tags/design-tools/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/etabs/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/etabs/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/etabs/"
+                href="http://localhost:1313/portfolio/tags/etabs/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/etabs/"
+                href="http://localhost:1313/portfolio/es/tags/etabs/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/etabs/"
+                href="http://localhost:1313/portfolio/fr/tags/etabs/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/engineering/etabs_postprocessor/</loc>
+    <loc>http://localhost:1313/portfolio/es/engineering/etabs_postprocessor/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/engineering/etabs_postprocessor/"
+                href="http://localhost:1313/portfolio/engineering/etabs_postprocessor/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/engineering/etabs_postprocessor/"
+                href="http://localhost:1313/portfolio/es/engineering/etabs_postprocessor/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/engineering/etabs_postprocessor/"
+                href="http://localhost:1313/portfolio/fr/engineering/etabs_postprocessor/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/experience/</loc>
+    <loc>http://localhost:1313/portfolio/es/experience/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/experience/"
+                href="http://localhost:1313/portfolio/experience/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/experience/"
+                href="http://localhost:1313/portfolio/es/experience/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/experience/"
+                href="http://localhost:1313/portfolio/fr/experience/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/skills/</loc>
+    <loc>http://localhost:1313/portfolio/es/skills/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/skills/"
+                href="http://localhost:1313/portfolio/skills/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/skills/"
+                href="http://localhost:1313/portfolio/es/skills/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/skills/"
+                href="http://localhost:1313/portfolio/fr/skills/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/opensees/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/opensees/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/opensees/"
+                href="http://localhost:1313/portfolio/tags/opensees/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/opensees/"
+                href="http://localhost:1313/portfolio/es/tags/opensees/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/opensees/"
+                href="http://localhost:1313/portfolio/fr/tags/opensees/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/post-processing/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/post-processing/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/post-processing/"
+                href="http://localhost:1313/portfolio/tags/post-processing/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/post-processing/"
+                href="http://localhost:1313/portfolio/es/tags/post-processing/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/post-processing/"
+                href="http://localhost:1313/portfolio/fr/tags/post-processing/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/engineering/concrete_sections/</loc>
+    <loc>http://localhost:1313/portfolio/es/engineering/concrete_sections/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/engineering/concrete_sections/"
+                href="http://localhost:1313/portfolio/engineering/concrete_sections/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/engineering/concrete_sections/"
+                href="http://localhost:1313/portfolio/es/engineering/concrete_sections/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/engineering/concrete_sections/"
+                href="http://localhost:1313/portfolio/fr/engineering/concrete_sections/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/engineering/retaining_walls/</loc>
+    <loc>http://localhost:1313/portfolio/es/engineering/retaining_walls/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/engineering/retaining_walls/"
+                href="http://localhost:1313/portfolio/engineering/retaining_walls/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/engineering/retaining_walls/"
+                href="http://localhost:1313/portfolio/es/engineering/retaining_walls/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/engineering/retaining_walls/"
+                href="http://localhost:1313/portfolio/fr/engineering/retaining_walls/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/retaining-walls/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/retaining-walls/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/retaining-walls/"
+                href="http://localhost:1313/portfolio/tags/retaining-walls/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/retaining-walls/"
+                href="http://localhost:1313/portfolio/es/tags/retaining-walls/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/retaining-walls/"
+                href="http://localhost:1313/portfolio/fr/tags/retaining-walls/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/safe/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/safe/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/safe/"
+                href="http://localhost:1313/portfolio/tags/safe/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/safe/"
+                href="http://localhost:1313/portfolio/es/tags/safe/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/safe/"
+                href="http://localhost:1313/portfolio/fr/tags/safe/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/sap2000/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/sap2000/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/sap2000/"
+                href="http://localhost:1313/portfolio/tags/sap2000/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/sap2000/"
+                href="http://localhost:1313/portfolio/es/tags/sap2000/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/sap2000/"
+                href="http://localhost:1313/portfolio/fr/tags/sap2000/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/contributions/scheduler_student_services/</loc>
+    <loc>http://localhost:1313/portfolio/es/contributions/scheduler_student_services/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/contributions/scheduler_student_services/"
+                href="http://localhost:1313/portfolio/contributions/scheduler_student_services/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/contributions/scheduler_student_services/"
+                href="http://localhost:1313/portfolio/es/contributions/scheduler_student_services/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/contributions/scheduler_student_services/"
+                href="http://localhost:1313/portfolio/fr/contributions/scheduler_student_services/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/scheduling/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/scheduling/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/scheduling/"
+                href="http://localhost:1313/portfolio/tags/scheduling/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/scheduling/"
+                href="http://localhost:1313/portfolio/es/tags/scheduling/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/scheduling/"
+                href="http://localhost:1313/portfolio/fr/tags/scheduling/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/section-analysis/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/section-analysis/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/section-analysis/"
+                href="http://localhost:1313/portfolio/tags/section-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/section-analysis/"
+                href="http://localhost:1313/portfolio/es/tags/section-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/section-analysis/"
+                href="http://localhost:1313/portfolio/fr/tags/section-analysis/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/about/</loc>
+    <loc>http://localhost:1313/portfolio/es/about/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/about/"
+                href="http://localhost:1313/portfolio/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/about/"
+                href="http://localhost:1313/portfolio/es/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/about/"
+                href="http://localhost:1313/portfolio/fr/about/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/streamlit/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/streamlit/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/streamlit/"
+                href="http://localhost:1313/portfolio/tags/streamlit/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/streamlit/"
+                href="http://localhost:1313/portfolio/es/tags/streamlit/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/streamlit/"
+                href="http://localhost:1313/portfolio/fr/tags/streamlit/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/engineering/structural_design/</loc>
+    <loc>http://localhost:1313/portfolio/es/engineering/structural_design/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/engineering/structural_design/"
+                href="http://localhost:1313/portfolio/engineering/structural_design/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/engineering/structural_design/"
+                href="http://localhost:1313/portfolio/es/engineering/structural_design/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/engineering/structural_design/"
+                href="http://localhost:1313/portfolio/fr/engineering/structural_design/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/structural-analysis/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/structural-analysis/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/structural-analysis/"
+                href="http://localhost:1313/portfolio/tags/structural-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/structural-analysis/"
+                href="http://localhost:1313/portfolio/es/tags/structural-analysis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/structural-analysis/"
+                href="http://localhost:1313/portfolio/fr/tags/structural-analysis/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/student-services/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/student-services/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/student-services/"
+                href="http://localhost:1313/portfolio/tags/student-services/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/student-services/"
+                href="http://localhost:1313/portfolio/es/tags/student-services/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/student-services/"
+                href="http://localhost:1313/portfolio/fr/tags/student-services/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/technical/</loc>
+    <loc>http://localhost:1313/portfolio/es/technical/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/technical/"
+                href="http://localhost:1313/portfolio/technical/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/technical/"
+                href="http://localhost:1313/portfolio/es/technical/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/technical/"
+                href="http://localhost:1313/portfolio/fr/technical/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/tags/walls/</loc>
+    <loc>http://localhost:1313/portfolio/es/tags/walls/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/walls/"
+                href="http://localhost:1313/portfolio/tags/walls/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/walls/"
+                href="http://localhost:1313/portfolio/es/tags/walls/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/walls/"
+                href="http://localhost:1313/portfolio/fr/tags/walls/"
                 />
   </url>
 </urlset>

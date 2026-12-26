@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on Felipe Cordero</title>
-		<link>http://localhost:1313/tags/</link>
+		<link>http://localhost:1313/portfolio/tags/</link>
 		<description>Recent content in Tags on Felipe Cordero</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,334 +12,334 @@
 		
 			<lastBuildDate>Sat, 28 Jun 2025 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/portfolio/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Chile</title>
-				<link>http://localhost:1313/tags/chile/</link>
+				<link>http://localhost:1313/portfolio/tags/chile/</link>
 				<pubDate>Sat, 28 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/chile/</guid>
+				<guid>http://localhost:1313/portfolio/tags/chile/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Earthquake-Engineering</title>
-				<link>http://localhost:1313/tags/earthquake-engineering/</link>
+				<link>http://localhost:1313/portfolio/tags/earthquake-engineering/</link>
 				<pubDate>Sat, 28 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/earthquake-engineering/</guid>
+				<guid>http://localhost:1313/portfolio/tags/earthquake-engineering/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Fiber-Models</title>
-				<link>http://localhost:1313/tags/fiber-models/</link>
+				<link>http://localhost:1313/portfolio/tags/fiber-models/</link>
 				<pubDate>Sat, 28 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/fiber-models/</guid>
+				<guid>http://localhost:1313/portfolio/tags/fiber-models/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Reinforced-Concrete</title>
-				<link>http://localhost:1313/tags/reinforced-concrete/</link>
+				<link>http://localhost:1313/portfolio/tags/reinforced-concrete/</link>
 				<pubDate>Sat, 28 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/reinforced-concrete/</guid>
+				<guid>http://localhost:1313/portfolio/tags/reinforced-concrete/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Research</title>
-				<link>http://localhost:1313/tags/research/</link>
+				<link>http://localhost:1313/portfolio/tags/research/</link>
 				<pubDate>Sat, 28 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/research/</guid>
+				<guid>http://localhost:1313/portfolio/tags/research/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Seismic-Analysis</title>
-				<link>http://localhost:1313/tags/seismic-analysis/</link>
+				<link>http://localhost:1313/portfolio/tags/seismic-analysis/</link>
 				<pubDate>Sat, 28 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/seismic-analysis/</guid>
+				<guid>http://localhost:1313/portfolio/tags/seismic-analysis/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Structural-Engineering</title>
-				<link>http://localhost:1313/tags/structural-engineering/</link>
+				<link>http://localhost:1313/portfolio/tags/structural-engineering/</link>
 				<pubDate>Sat, 28 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/structural-engineering/</guid>
+				<guid>http://localhost:1313/portfolio/tags/structural-engineering/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Thesis</title>
-				<link>http://localhost:1313/tags/thesis/</link>
+				<link>http://localhost:1313/portfolio/tags/thesis/</link>
 				<pubDate>Sat, 28 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/thesis/</guid>
+				<guid>http://localhost:1313/portfolio/tags/thesis/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Coding</title>
-				<link>http://localhost:1313/tags/coding/</link>
+				<link>http://localhost:1313/portfolio/tags/coding/</link>
 				<pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/coding/</guid>
+				<guid>http://localhost:1313/portfolio/tags/coding/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Education</title>
-				<link>http://localhost:1313/tags/education/</link>
+				<link>http://localhost:1313/portfolio/tags/education/</link>
 				<pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/education/</guid>
+				<guid>http://localhost:1313/portfolio/tags/education/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Interactive-Learning</title>
-				<link>http://localhost:1313/tags/interactive-learning/</link>
+				<link>http://localhost:1313/portfolio/tags/interactive-learning/</link>
 				<pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/interactive-learning/</guid>
+				<guid>http://localhost:1313/portfolio/tags/interactive-learning/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Mathematics</title>
-				<link>http://localhost:1313/tags/mathematics/</link>
+				<link>http://localhost:1313/portfolio/tags/mathematics/</link>
 				<pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/mathematics/</guid>
+				<guid>http://localhost:1313/portfolio/tags/mathematics/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Parenting</title>
-				<link>http://localhost:1313/tags/parenting/</link>
+				<link>http://localhost:1313/portfolio/tags/parenting/</link>
 				<pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/parenting/</guid>
+				<guid>http://localhost:1313/portfolio/tags/parenting/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Stem</title>
-				<link>http://localhost:1313/tags/stem/</link>
+				<link>http://localhost:1313/portfolio/tags/stem/</link>
 				<pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/stem/</guid>
+				<guid>http://localhost:1313/portfolio/tags/stem/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Visual-Learning</title>
-				<link>http://localhost:1313/tags/visual-learning/</link>
+				<link>http://localhost:1313/portfolio/tags/visual-learning/</link>
 				<pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/visual-learning/</guid>
+				<guid>http://localhost:1313/portfolio/tags/visual-learning/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Academic</title>
-				<link>http://localhost:1313/tags/academic/</link>
+				<link>http://localhost:1313/portfolio/tags/academic/</link>
 				<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/academic/</guid>
+				<guid>http://localhost:1313/portfolio/tags/academic/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Ai</title>
-				<link>http://localhost:1313/tags/ai/</link>
+				<link>http://localhost:1313/portfolio/tags/ai/</link>
 				<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/ai/</guid>
+				<guid>http://localhost:1313/portfolio/tags/ai/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Hugo</title>
-				<link>http://localhost:1313/tags/hugo/</link>
+				<link>http://localhost:1313/portfolio/tags/hugo/</link>
 				<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/hugo/</guid>
+				<guid>http://localhost:1313/portfolio/tags/hugo/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Machine-Learning</title>
-				<link>http://localhost:1313/tags/machine-learning/</link>
+				<link>http://localhost:1313/portfolio/tags/machine-learning/</link>
 				<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/machine-learning/</guid>
+				<guid>http://localhost:1313/portfolio/tags/machine-learning/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Personal-Journey</title>
-				<link>http://localhost:1313/tags/personal-journey/</link>
+				<link>http://localhost:1313/portfolio/tags/personal-journey/</link>
 				<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/personal-journey/</guid>
+				<guid>http://localhost:1313/portfolio/tags/personal-journey/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Portfolio</title>
-				<link>http://localhost:1313/tags/portfolio/</link>
+				<link>http://localhost:1313/portfolio/tags/portfolio/</link>
 				<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/portfolio/</guid>
+				<guid>http://localhost:1313/portfolio/tags/portfolio/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Theme</title>
-				<link>http://localhost:1313/tags/theme/</link>
+				<link>http://localhost:1313/portfolio/tags/theme/</link>
 				<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/theme/</guid>
+				<guid>http://localhost:1313/portfolio/tags/theme/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Web-Development</title>
-				<link>http://localhost:1313/tags/web-development/</link>
+				<link>http://localhost:1313/portfolio/tags/web-development/</link>
 				<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/web-development/</guid>
+				<guid>http://localhost:1313/portfolio/tags/web-development/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Automation</title>
-				<link>http://localhost:1313/tags/automation/</link>
+				<link>http://localhost:1313/portfolio/tags/automation/</link>
 				<pubDate>Sun, 11 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/automation/</guid>
+				<guid>http://localhost:1313/portfolio/tags/automation/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Bim</title>
-				<link>http://localhost:1313/tags/bim/</link>
+				<link>http://localhost:1313/portfolio/tags/bim/</link>
 				<pubDate>Sun, 11 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/bim/</guid>
+				<guid>http://localhost:1313/portfolio/tags/bim/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Construction-Technology</title>
-				<link>http://localhost:1313/tags/construction-technology/</link>
+				<link>http://localhost:1313/portfolio/tags/construction-technology/</link>
 				<pubDate>Sun, 11 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/construction-technology/</guid>
+				<guid>http://localhost:1313/portfolio/tags/construction-technology/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Python</title>
-				<link>http://localhost:1313/tags/python/</link>
+				<link>http://localhost:1313/portfolio/tags/python/</link>
 				<pubDate>Sun, 11 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/python/</guid>
+				<guid>http://localhost:1313/portfolio/tags/python/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Real-Time-Analysis</title>
-				<link>http://localhost:1313/tags/real-time-analysis/</link>
+				<link>http://localhost:1313/portfolio/tags/real-time-analysis/</link>
 				<pubDate>Sun, 11 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/real-time-analysis/</guid>
+				<guid>http://localhost:1313/portfolio/tags/real-time-analysis/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Blog</title>
-				<link>http://localhost:1313/tags/blog/</link>
+				<link>http://localhost:1313/portfolio/tags/blog/</link>
 				<pubDate>Wed, 07 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/blog/</guid>
+				<guid>http://localhost:1313/portfolio/tags/blog/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Careercanvas</title>
-				<link>http://localhost:1313/tags/careercanvas/</link>
+				<link>http://localhost:1313/portfolio/tags/careercanvas/</link>
 				<pubDate>Wed, 07 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/careercanvas/</guid>
+				<guid>http://localhost:1313/portfolio/tags/careercanvas/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Welcome</title>
-				<link>http://localhost:1313/tags/welcome/</link>
+				<link>http://localhost:1313/portfolio/tags/welcome/</link>
 				<pubDate>Wed, 07 May 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/welcome/</guid>
+				<guid>http://localhost:1313/portfolio/tags/welcome/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Beam-Analysis</title>
-				<link>http://localhost:1313/tags/beam-analysis/</link>
+				<link>http://localhost:1313/portfolio/tags/beam-analysis/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/beam-analysis/</guid>
+				<guid>http://localhost:1313/portfolio/tags/beam-analysis/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Community</title>
-				<link>http://localhost:1313/tags/community/</link>
+				<link>http://localhost:1313/portfolio/tags/community/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/community/</guid>
+				<guid>http://localhost:1313/portfolio/tags/community/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Concrete-Design</title>
-				<link>http://localhost:1313/tags/concrete-design/</link>
+				<link>http://localhost:1313/portfolio/tags/concrete-design/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/concrete-design/</guid>
+				<guid>http://localhost:1313/portfolio/tags/concrete-design/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Design-Tools</title>
-				<link>http://localhost:1313/tags/design-tools/</link>
+				<link>http://localhost:1313/portfolio/tags/design-tools/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/design-tools/</guid>
+				<guid>http://localhost:1313/portfolio/tags/design-tools/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Etabs</title>
-				<link>http://localhost:1313/tags/etabs/</link>
+				<link>http://localhost:1313/portfolio/tags/etabs/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/etabs/</guid>
+				<guid>http://localhost:1313/portfolio/tags/etabs/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Opensees</title>
-				<link>http://localhost:1313/tags/opensees/</link>
+				<link>http://localhost:1313/portfolio/tags/opensees/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/opensees/</guid>
+				<guid>http://localhost:1313/portfolio/tags/opensees/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Post-Processing</title>
-				<link>http://localhost:1313/tags/post-processing/</link>
+				<link>http://localhost:1313/portfolio/tags/post-processing/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/post-processing/</guid>
+				<guid>http://localhost:1313/portfolio/tags/post-processing/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Retaining-Walls</title>
-				<link>http://localhost:1313/tags/retaining-walls/</link>
+				<link>http://localhost:1313/portfolio/tags/retaining-walls/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/retaining-walls/</guid>
+				<guid>http://localhost:1313/portfolio/tags/retaining-walls/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Safe</title>
-				<link>http://localhost:1313/tags/safe/</link>
+				<link>http://localhost:1313/portfolio/tags/safe/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/safe/</guid>
+				<guid>http://localhost:1313/portfolio/tags/safe/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Sap2000</title>
-				<link>http://localhost:1313/tags/sap2000/</link>
+				<link>http://localhost:1313/portfolio/tags/sap2000/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/sap2000/</guid>
+				<guid>http://localhost:1313/portfolio/tags/sap2000/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Scheduling</title>
-				<link>http://localhost:1313/tags/scheduling/</link>
+				<link>http://localhost:1313/portfolio/tags/scheduling/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/scheduling/</guid>
+				<guid>http://localhost:1313/portfolio/tags/scheduling/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Section-Analysis</title>
-				<link>http://localhost:1313/tags/section-analysis/</link>
+				<link>http://localhost:1313/portfolio/tags/section-analysis/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/section-analysis/</guid>
+				<guid>http://localhost:1313/portfolio/tags/section-analysis/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Streamlit</title>
-				<link>http://localhost:1313/tags/streamlit/</link>
+				<link>http://localhost:1313/portfolio/tags/streamlit/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/streamlit/</guid>
+				<guid>http://localhost:1313/portfolio/tags/streamlit/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Structural-Analysis</title>
-				<link>http://localhost:1313/tags/structural-analysis/</link>
+				<link>http://localhost:1313/portfolio/tags/structural-analysis/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/structural-analysis/</guid>
+				<guid>http://localhost:1313/portfolio/tags/structural-analysis/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Student-Services</title>
-				<link>http://localhost:1313/tags/student-services/</link>
+				<link>http://localhost:1313/portfolio/tags/student-services/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/student-services/</guid>
+				<guid>http://localhost:1313/portfolio/tags/student-services/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Walls</title>
-				<link>http://localhost:1313/tags/walls/</link>
+				<link>http://localhost:1313/portfolio/tags/walls/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/walls/</guid>
+				<guid>http://localhost:1313/portfolio/tags/walls/</guid>
 				<description></description>
 			</item>
 	</channel>
