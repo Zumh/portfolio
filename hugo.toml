@@ -1,0 +1,8 @@
+
+baseURL = 'https://zumh.github.io'
+locale = 'en-us'
+title = 'lian portfolio'
+theme = 'careercanvas'
+
+[params.pexels]
+  queries = ['sky and clouds']
