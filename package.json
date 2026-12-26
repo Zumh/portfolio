@@ -96,5 +96,9 @@
   "bugs": {
     "url": "https://github.com/felipecordero/felipecordero.github.io/issues"
   },
-  "homepage": "https://github.com/felipecordero/felipecordero.github.io#readme"
+  "homepage": "https://github.com/felipecordero/felipecordero.github.io#readme",
+  "engines": {
+  "node": ">=24"
+  }
+  
 }
