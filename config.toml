@@ -1,5 +1,5 @@
 # Hugo Site Configuration
-baseURL = "https://felipecordero.com"
+baseURL = "https://zumh.github.io/portfolio/"
 locale = "en-us"
 title = "Felipe Cordero"
 theme = "careercanvas"
