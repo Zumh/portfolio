@@ -1,0 +1,4 @@
+baseURL: https://zumh.github.io/portfolio
+locale: "en-us"
+title: "Lian"
+theme: ["PaperMod"]
