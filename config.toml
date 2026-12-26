@@ -1,7 +1,7 @@
 # Hugo Site Configuration
 baseURL = "https://zumh.github.io/portfolio/"
 locale = "en-us"
-title = "Felipe Cordero"
+title = "Lian Lung ler"
 theme = "careercanvas"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
@@ -60,26 +60,26 @@ defaultContentLanguageInSubdir = false
   writeStats = true
 
 [params]
-name = "Felipe Cordero"
-firstName = "Felipe"
-lastName = "Cordero"
-email = "mail@felipecordero.com"
+name = "Lian Lung Ler"
+firstName = "Lian"
+lastName = "Lung Ler"
+email = "zumhliansang@live.ca"
 profile_image = "/images/felipe-cordero-profile.jpg"
-author = "Felipe Cordero"
+author = "Lian Lung Ler"
 
 og_image = "images/felipecordero-og.png"
 
 description = "Head of Technology at Fireraven. Hands-on tech leadership for FireGuard and RedRaven: guardrails, security, and compliance for LLM agents, bridging product vision with AI systems engineering."
 
-linkedin_url = "https://www.linkedin.com/in/felipe-cordero-osorio"
-linkedin_text = "linkedin.com/in/felipe-cordero-osorio"
-github_url = "https://github.com/felipecordero"
-github_text = "github.com/felipecordero"
+linkedin_url = "https://www.linkedin.com/in/zumhller/"
+linkedin_text = "https://www.linkedin.com/in/zumhller/"
+github_url = "https://github.com/Zumh/"
+github_text = "github.com/lianller"
 
-calendly_url = "https://calendly.com/correofelipecordero/30min"
+calendly_url = "nohting"
 calendly_height = "700px"
 
-copyright = "Felipe Cordero"
+copyright = "Lian Lung Ler"
 
 
 resume_url_en = "/files/Felipe_Cordero_CV_ENG.pdf"
@@ -94,11 +94,11 @@ youversionappkey = ""
 
 [[params.social]]
 icon = "linkedin-in"
-url = "https://www.linkedin.com/in/felipe-cordero-osorio/"
+url = "https://www.linkedin.com/in/zumhller/"
 
 [[params.social]]
 icon = "github"
-url = "https://github.com/felipecordero"
+url = "https://github.com/Zumh/"
 
 sectionPagesMenu = 'main'
 

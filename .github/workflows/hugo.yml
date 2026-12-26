@@ -53,8 +53,8 @@ jobs:
         id: pages
         uses: actions/configure-pages@v6
 
-      - name: Verify PostCSS
-        run: npx postcss --version
+      - name: Install Node.js dependencies
+        run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
 
       - name: Build with Hugo
         env:
