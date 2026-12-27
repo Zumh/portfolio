@@ -6,7 +6,7 @@ export const site = {
   email: 'hello@example.com',
   github: 'https://github.com/yourusername',
   linkedin: 'https://www.linkedin.com/in/yourusername/',
-  resume: '/resume.pdf',
+  resume: `${import.meta.env.BASE_URL.replace(/\/?$/, '/')}resume.pdf`,
   intro: 'I build reliable software and explore the systems that keep it connected.',
   about: [
     'I am a software engineering student focused on backend development, systems, networking, and practical security. I enjoy understanding how things work beneath the interface — from APIs and services to infrastructure and protocols.',
