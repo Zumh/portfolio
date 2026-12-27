@@ -1,0 +1,113 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import { site, experience, projects, writing } from '../data/site';
+---
+<BaseLayout title={`${site.name} — ${site.role}`} description={site.intro}>
+  <div class="site-shell">
+    <header class="mobile-header">
+      <a class="monogram" href="#top" aria-label="Back to top">{site.initials}</a>
+      <a class="mobile-resume" href={site.resume} target="_blank" rel="noreferrer">Résumé <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <a class="monogram desktop-monogram" href="#top" aria-label="Back to top">{site.initials}</a>
+        <div class="identity">
+          <p class="eyebrow">PORTFOLIO / 2026</p>
+          <h1>{site.name}</h1>
+          <p class="role">{site.role}</p>
+          <p class="location"><span class="status-dot"></span>{site.location}</p>
+          <p class="intro">{site.intro}</p>
+        </div>
+
+        <nav class="side-nav" aria-label="Main navigation">
+          <a href="#about"><span>01</span> About</a>
+          <a href="#experience"><span>02</span> Experience</a>
+          <a href="#projects"><span>03</span> Projects</a>
+          <a href="#writing"><span>04</span> Writing</a>
+          <a href="#resume"><span>05</span> Résumé</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="social-links">
+            <a href={site.github} target="_blank" rel="noreferrer" aria-label="GitHub">GH <span>↗</span></a>
+            <a href={site.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">IN <span>↗</span></a>
+            <a href={`mailto:${site.email}`} aria-label="Email">MAIL <span>↗</span></a>
+          </div>
+          <p class="copyright">© 2026 {site.name}</p>
+        </div>
+      </div>
+    </aside>
+
+    <main id="top" class="content">
+      <section id="about" class="content-section about-section">
+        <SectionHeading number="01" title="About" />
+        {site.about.map((paragraph) => <p class="body-copy">{paragraph}</p>)}
+        <p class="body-copy">Currently interested in <span class="accent">backend systems</span>, <span class="accent">networking</span>, <span class="accent">Linux</span>, and <span class="accent">defensive security</span>.</p>
+      </section>
+
+      <section id="experience" class="content-section">
+        <SectionHeading number="02" title="Experience" />
+        <div class="timeline">
+          {experience.map((item) => (
+            <article class="timeline-item">
+              <p class="period">{item.period}</p>
+              <div>
+                <h3>{item.title}</h3>
+                <p class="organization">{item.organization}</p>
+                <p class="item-copy">{item.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="projects" class="content-section">
+        <SectionHeading number="03" title="Selected projects" />
+        <div class="project-list">
+          {projects.map((project) => (
+            <article class="project-card">
+              <div class="project-topline"><span class="project-mark">↗</span><span class="project-type">PROJECT</span></div>
+              <h3><a href={project.href} target="_blank" rel="noreferrer">{project.name}<span class="external-arrow" aria-hidden="true"> ↗</span></a></h3>
+              <p class="item-copy">{project.description}</p>
+              <ul class="tag-list">{project.tags.map((tag) => <li>{tag}</li>)}</ul>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="writing" class="content-section">
+        <SectionHeading number="04" title="Writing & research" />
+        <div class="writing-list">
+          {writing.map((item) => (
+            <a class="writing-row" href={item.href}>
+              <div><span class="writing-kind">{item.kind}</span><h3>{item.title}</h3></div>
+              <span class="writing-date">{item.date}</span>
+              <span class="writing-arrow" aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section id="resume" class="content-section resume-section">
+        <SectionHeading number="05" title="Résumé" />
+        <p class="body-copy">A concise overview of my experience, technical skills, and education.</p>
+        <div class="resume-actions">
+          <a class="primary-link" href={site.resume} target="_blank" rel="noreferrer">Open résumé <span>↗</span></a>
+          <a class="secondary-link" href={site.resume} download>Download PDF <span>↓</span></a>
+        </div>
+        <div class="pdf-frame">
+          <object data={site.resume} type="application/pdf" aria-label="Résumé PDF viewer">
+            <div class="pdf-fallback"><p>Résumé preview will appear here once you add your PDF.</p><a href={site.resume}>Open résumé PDF ↗</a></div>
+          </object>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <p>Designed with clarity. Built with Astro.</p>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+</BaseLayout>
