@@ -1,15 +1,15 @@
 export const site = {
-  name: 'Your Name',
-  initials: 'YN',
-  role: 'Backend Developer · Cybersecurity Researcher',
+  name: 'Lian Lung Ler',
+  initials: 'ZL',
+  role: 'Backend Developer, Cybersecurity Researcher, Agentic AI',
   location: 'Ontario, Canada',
-  email: 'hello@example.com',
-  github: 'https://github.com/yourusername',
-  linkedin: 'https://www.linkedin.com/in/yourusername/',
+  email: 'zumhliansang@live.ca',
+  github: 'https://github.com/Zumh',
+  linkedin: 'https://www.linkedin.com/in/zumhller/',
   resume: `${import.meta.env.BASE_URL.replace(/\/?$/, '/')}resume.pdf`,
   intro: 'I build reliable software and explore the systems that keep it connected.',
   about: [
-    'I am a software engineering student focused on backend development, systems, networking, and practical security. I enjoy understanding how things work beneath the interface — from APIs and services to infrastructure and protocols.',
+    'I am a software engineering student focused on backend development, systems, networking, Agentic AI and practical security. I enjoy understanding how things work beneath the interface — from APIs and services to infrastructure and protocols.',
     'My interests sit where dependable software meets secure infrastructure. I value clear engineering, thoughtful design, and tools that do their job without getting in the way.'
   ],
 };
