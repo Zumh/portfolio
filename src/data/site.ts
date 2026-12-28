@@ -10,9 +10,11 @@ export const site = {
   intro: 'I build reliable software and explore the systems that keep it connected.',
   
   about: [
-    "Hi, I'm Lian! I'm a Software Engineering student interested in Backend Development, Systems Programming, Cybersecurity, IoT, and Agentic AI. I enjoy understanding how things work beneath the interface, from APIs and networks to infrastructure and security.",
-    "I also serve part-time as a Signal Operator in the Canadian Armed Forces (CAF), where I've gained experience in military communications, networking, and information systems. This experience has shaped my approach to teamwork, problem-solving, adaptability, and working under pressure.",
-    "Outside of technology, I enjoy exploring new ideas, spending time in nature, and biking."
+
+"Hi, I'm Lian! I'm a Software Engineering student interested in Backend Development, Systems Programming, Cybersecurity, IoT, and Agentic AI. I lding practical solutions — from backend services and APIs to networked systems and secure infrastructure.enjoy both understanding how technology works beneath the interface and bui",
+"I also serve part-time as a Signal Operator in the Canadian Armed Forces (CAF), where I've gained experience in military communications, networking, and information systems. This experience has shaped my approach to teamwork, problem-solving, adaptability, and working under pressure.",
+"Outside of technology, I enjoy exploring new ideas, spending time in nature, and biking."
+
   ],
 
 };
