@@ -10,13 +10,9 @@ export const site = {
   intro: 'I build reliable software and explore the systems that keep it connected.',
   
   about: [
-    "Hi, I'm Lian! I enjoy tinkering with technology and engineering secure, reliable products. My main interests include Backend Development, Systems Programming, Cybersecurity, Internet of Things (IoT), and Agentic AI. I enjoy understanding how technology works beneath the interface — from APIs and backend services to networks, infrastructure, and security.",
-
-    "Alongside my software engineering studies, I serve part-time as a Signal Operator in the Canadian Armed Forces (CAF), where I've gained experience in military communications, networking, and information systems. This experience has strengthened my problem-solving, teamwork, adaptability, time management, and ability to work under pressure.",
-
-    "I'm particularly interested in building reliable, secure systems and exploring how emerging technologies can solve real-world problems. I enjoy learning through hands-on projects, experimentation, and turning ideas into practical solutions.",
-
-    "Outside of technology, I enjoy exploring nature and biking."
+    "Hi, I'm Lian! I'm a Software Engineering student interested in Backend Development, Systems Programming, Cybersecurity, IoT, and Agentic AI. I enjoy understanding how things work beneath the interface, from APIs and networks to infrastructure and security.",
+    "I also serve part-time as a Signal Operator in the Canadian Armed Forces (CAF), where I've gained experience in military communications, networking, and information systems. This experience has shaped my approach to teamwork, problem-solving, adaptability, and working under pressure.",
+    "Outside of technology, I enjoy exploring new ideas, spending time in nature, and biking."
   ],
 
 };
