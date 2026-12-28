@@ -11,9 +11,8 @@ export const site = {
   
   about: [
 
-"Hi, I'm Lian! I really enjoyed building Backend systems, Systems Programming, Cybersecurity research, IoT, and Agentic AI.",
-"Especially building practical solutions for real world challenges from backend services and APIs to networked systems and secure infrastructure.",
-"I also serve part-time as a Signal Operator in the Canadian Armed Forces (CAF), where I've gained experience in military communications, networking, and information systems. This experience has shaped my approach to teamwork, problem-solving, adaptability, and working under pressure.",
+"Hi, I'm Lian! I enjoy building systems and exploring how technology works beneath the surface. I'm a Software Engineering student drawn to the intersection of backend engineering, networking, and security. I take particular interest in understanding complex technical problems and turning ideas into practical solutions, whether that's developing backend services, working with connected devices, or exploring intelligent systems.",
+"As part-time Signal Operator in the Canadian Armed Forces (CAF), where I've gained experience in various military comm from HF radios, networking, and information systems. This experience has shaped my approach to teamwork, problem-solving, adaptability, and working under pressure.",
 "Outside of technology, I enjoy exploring new ideas, spending time in nature, and biking."
 
   ],
