@@ -57,4 +57,3 @@ The production site is generated in `dist/`.
 - The résumé viewer uses the browser's native PDF viewer (`object` element). On browsers that do not display PDFs inline, the Open and Download links remain available.
 - No analytics, tracking scripts, or external UI libraries are included.
 - Google Fonts are loaded remotely; remove the font links in `BaseLayout.astro` to use system fonts only.
-- Do not publish sensitive military, operational, customer, or security-research information. Describe work at a level cleared for public release.
