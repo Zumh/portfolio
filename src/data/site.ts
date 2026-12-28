@@ -16,7 +16,7 @@ export const site = {
 
     "I'm particularly interested in building reliable, secure systems and exploring how emerging technologies can solve real-world problems. I enjoy learning through hands-on projects, experimentation, and turning ideas into practical solutions.",
 
-    "Outside of technology, I enjoy exploring nature and going biking."
+    "Outside of technology, I enjoy exploring nature and biking."
   ],
 
 };
